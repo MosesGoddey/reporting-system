@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>WhistleTrack Nigeria | Speak Up. Stay Safe. Stop Corruption.</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "#93000a",
+                        "tertiary": "#003f0b",
+                        "on-primary-fixed": "#001945",
+                        "tertiary-fixed": "#a3f69c",
+                        "surface-container": "#eeeeee",
+                        "secondary": "#005db7",
+                        "inverse-surface": "#2f3131",
+                        "inverse-primary": "#b0c6ff",
+                        "primary-fixed-dim": "#b0c6ff",
+                        "outline": "#737783",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "error-container": "#ffdad6",
+                        "secondary-container": "#64a1ff",
+                        "outline-variant": "#c3c6d4",
+                        "on-background": "#1a1c1c",
+                        "on-error": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed-variant": "#00429c",
+                        "surface-container-lowest": "#ffffff",
+                        "surface": "#f9f9f9",
+                        "primary-container": "#0d47a1",
+                        "on-secondary-container": "#003670",
+                        "on-secondary-fixed-variant": "#00468c",
+                        "secondary-fixed": "#d6e3ff",
+                        "tertiary-fixed-dim": "#88d982",
+                        "surface-tint": "#2b5bb5",
+                        "primary": "#003178",
+                        "on-secondary": "#ffffff",
+                        "surface-dim": "#dadada",
+                        "tertiary-container": "#005914",
+                        "secondary-fixed-dim": "#a9c7ff",
+                        "error": "#ba1a1a",
+                        "background": "#f9f9f9",
+                        "primary-fixed": "#d9e2ff",
+                        "on-tertiary-fixed": "#002204",
+                        "surface-variant": "#e2e2e2",
+                        "on-primary-container": "#a1bbff",
+                        "surface-container-high": "#e8e8e8",
+                        "surface-container-highest": "#e2e2e2",
+                        "surface-container-low": "#f3f3f3",
+                        "inverse-on-surface": "#f1f1f1",
+                        "surface-bright": "#f9f9f9",
+                        "on-surface-variant": "#434652",
+                        "on-secondary-fixed": "#001b3d",
+                        "on-primary": "#ffffff",
+                        "on-surface": "#1a1c1c",
+                        "on-tertiary-container": "#7ecf79"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1200px",
+                        "unit": "8px",
+                        "md": "24px",
+                        "lg": "40px",
+                        "sm": "12px",
+                        "xs": "4px",
+                        "xl": "64px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "caption": ["Inter"],
+                        "h2": ["Poppins"],
+                        "body-lg": ["Inter"],
+                        "h3": ["Poppins"],
+                        "label-mono": ["JetBrains Mono"],
+                        "body-sm": ["Inter"],
+                        "h1": ["Poppins"],
+                        "button": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "caption": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "label-mono": ["14px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                        "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "h1": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "button": ["16px", {"lineHeight": "1", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .step-connector::after {
+            content: '';
+            position: absolute;
+            top: 24px;
+            left: 100%;
+            width: 100%;
+            height: 2px;
+            background-color: #e2e2e2;
+            z-index: 0;
+        }
+        @media (max-width: 768px) {
+            .step-connector::after { display: none; }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 fixed top-0 z-50 w-full h-16">
+<nav class="flex justify-between items-center w-full px-8 h-full max-w-[1200px] mx-auto">
+<div class="text-xl font-bold text-blue-900 dark:text-white flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="shield">shield</span>
+<span class="font-h3 text-primary">WhistleTrack Nigeria</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-sans text-sm font-medium tracking-wide text-slate-600 dark:text-slate-400 hover:text-blue-800 transition-colors" href="#">Report Corruption</a>
+<a class="font-sans text-sm font-medium tracking-wide text-slate-600 dark:text-slate-400 hover:text-blue-800 transition-colors" href="#">Track Report</a>
+<a class="font-sans text-sm font-medium tracking-wide text-slate-600 dark:text-slate-400 hover:text-blue-800 transition-colors" href="#">Public Dashboard</a>
+<a class="font-sans text-sm font-medium tracking-wide text-primary border border-primary px-4 py-2 rounded transition-all hover:bg-slate-50" href="#">Staff Login</a>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden p-2 text-primary">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</nav>
+</header>
+<main class="flex-grow pt-16">
+<!-- Hero Section -->
+<section class="relative overflow-hidden bg-surface py-xl">
+<div class="absolute inset-0 z-0 opacity-10">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,#003178_0%,transparent_50%)]"></div>
+</div>
+<div class="max-w-[1200px] mx-auto px-8 relative z-10 grid md:grid-cols-2 gap-md items-center">
+<div class="flex flex-col gap-sm">
+<span class="font-label-mono text-secondary uppercase tracking-widest bg-secondary-fixed/30 px-3 py-1 rounded-full w-fit">National Integrity Portal</span>
+<h1 class="font-h1 text-primary leading-tight">Speak Up. Stay Safe. Stop Corruption.</h1>
+<p class="font-body-lg text-on-surface-variant max-w-lg">Anonymous. Encrypted. Enforced by Law. Join thousands of Nigerians securing our future through transparency.</p>
+<div class="flex flex-wrap gap-md mt-sm">
+<button class="font-button text-button bg-primary text-on-primary px-lg py-md rounded-xl hover:bg-primary-container transition-all flex items-center gap-2 shadow-lg shadow-primary/20">
+                            Report Now
+                            <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<button class="font-button text-button border-2 border-primary text-primary px-lg py-md rounded-xl hover:bg-primary/5 transition-all">
+                            Track Your Report
+                        </button>
+</div>
+</div>
+<div class="hidden md:block relative">
+<img alt="Institutional Integrity" class="rounded-xl shadow-2xl" data-alt="Modern government building in Abuja with clean architectural lines and Nigerian flag under a clear blue sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBk1CVGdvlArVOU9iSeXFBJt4r_3CXmPdzCVBtZmXSoHBghVBO8Z-4Dxvvw9jvLjez8gOwTQ9pmmHmQfc4mWB1gkP7q0-UoyNoAPcTpjx82sqNw_ctgfbNPoqunGqcj0E4fqLunlKu3ez-1kwdPNfXmUPXb80pi-FSRPn3MT-BDvtWdr4BZFwW75Fdyz9l_pw1dDq_jNSxSKtsDAnXHZmKltSfE1LXhF3V84-C_XpAnaGBzjUuXu9q9VapHi1SJUTY4GqkS6V-OPEc"/>
+<div class="absolute -bottom-6 -left-6 bg-white p-sm rounded-lg shadow-xl border border-outline-variant flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary" data-icon="verified_user">verified_user</span>
+</div>
+<div>
+<p class="font-caption text-on-surface">End-to-End Encryption</p>
+<p class="text-[10px] font-label-mono text-outline">AES-256 SECURED</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Definition Boxes (Bento-style) -->
+<section class="py-xl max-w-[1200px] mx-auto px-8">
+<div class="grid md:grid-cols-2 gap-gutter">
+<div class="bg-white p-lg rounded-xl border border-outline-variant hover:border-primary transition-all group flex gap-md">
+<div class="bg-primary-fixed w-16 h-16 rounded-xl flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="person">person</span>
+</div>
+<div>
+<h3 class="font-h3 text-primary mb-2">For Victims</h3>
+<p class="font-body-md text-on-surface-variant">Have you been asked for a bribe or suffered from corrupt practices? Your identity is protected while you seek justice.</p>
+</div>
+</div>
+<div class="bg-white p-lg rounded-xl border border-outline-variant hover:border-tertiary transition-all group flex gap-md">
+<div class="bg-tertiary-fixed w-16 h-16 rounded-xl flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-tertiary text-3xl" data-icon="groups">groups</span>
+</div>
+<div>
+<h3 class="font-h3 text-tertiary mb-2">For Beneficiaries</h3>
+<p class="font-body-md text-on-surface-variant">Witnessed procurement fraud or nepotism affecting your community? Report community project diversions safely.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- How It Works -->
+<section class="bg-surface-container py-xl">
+<div class="max-w-[1200px] mx-auto px-8">
+<div class="text-center mb-xl">
+<h2 class="font-h2 text-primary">The Whistleblowing Pipeline</h2>
+<p class="font-body-md text-on-surface-variant mt-xs">A transparent process from submission to resolution.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-xl relative">
+<!-- Step 1 -->
+<div class="flex flex-col items-center text-center relative z-10 step-connector">
+<div class="w-16 h-16 rounded-full bg-primary text-on-primary flex items-center justify-center mb-md border-4 border-white shadow-md">
+<span class="material-symbols-outlined" data-icon="description">description</span>
+</div>
+<h4 class="font-h3 text-primary text-lg mb-2">1. Submit Report</h4>
+<p class="font-body-sm text-on-surface-variant px-sm">Upload documents, photos, or voice notes. Use our secure portal or mobile app.</p>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col items-center text-center relative z-10 step-connector">
+<div class="w-16 h-16 rounded-full bg-primary text-on-primary flex items-center justify-center mb-md border-4 border-white shadow-md">
+<span class="material-symbols-outlined" data-icon="account_balance">account_balance</span>
+</div>
+<h4 class="font-h3 text-primary text-lg mb-2">2. Agency Responds</h4>
+<p class="font-body-sm text-on-surface-variant px-sm">Assigned agencies (ICPC, EFCC) begin verification within 48 hours of filing.</p>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col items-center text-center relative z-10">
+<div class="w-16 h-16 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center mb-md border-4 border-white shadow-md">
+<span class="material-symbols-outlined" data-icon="trending_up">trending_up</span>
+</div>
+<h4 class="font-h3 text-tertiary text-lg mb-2">3. Track &amp; Escalate</h4>
+<p class="font-body-sm text-on-surface-variant px-sm">Monitor progress via your Case ID. If inactive, escalate to the National Ombudsman.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust Badges -->
+<section class="py-md border-y border-outline-variant bg-white">
+<div class="max-w-[1200px] mx-auto px-8 flex flex-wrap justify-center items-center gap-xl opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+<div class="flex items-center gap-2">
+<span class="font-label-mono font-bold text-slate-900">ICPC</span>
+<span class="text-[10px] font-bold bg-tertiary-fixed text-tertiary px-2 py-0.5 rounded">COMPLIANT</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-label-mono font-bold text-slate-900">NEITI</span>
+<span class="text-[10px] font-bold bg-tertiary-fixed text-tertiary px-2 py-0.5 rounded">CERTIFIED</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-label-mono font-bold text-slate-900">OGP</span>
+<span class="text-[10px] font-bold bg-tertiary-fixed text-tertiary px-2 py-0.5 rounded">MEMBER</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-label-mono font-bold text-slate-900">NITDA</span>
+<span class="text-[10px] font-bold bg-tertiary-fixed text-tertiary px-2 py-0.5 rounded">SECURE</span>
+</div>
+</div>
+</section>
+<!-- Live Stats Counter -->
+<section class="py-xl max-w-[1200px] mx-auto px-8">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-md">
+<div class="bg-white p-md rounded-xl border border-outline-variant text-center shadow-sm">
+<p class="font-h2 text-primary">1,247</p>
+<p class="font-caption text-on-surface-variant uppercase">Reports Filed This Month</p>
+</div>
+<div class="bg-white p-md rounded-xl border border-outline-variant text-center shadow-sm">
+<p class="font-h2 text-tertiary">842</p>
+<p class="font-caption text-on-surface-variant uppercase">Resolved Cases</p>
+</div>
+<div class="bg-white p-md rounded-xl border border-outline-variant text-center shadow-sm">
+<p class="font-h2 text-primary">45</p>
+<p class="font-caption text-on-surface-variant uppercase">Agencies Monitoring</p>
+</div>
+<div class="bg-white p-md rounded-xl border border-outline-variant text-center shadow-sm">
+<p class="font-h2 text-secondary">34</p>
+<p class="font-caption text-on-surface-variant uppercase">Days Avg Resolution</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 mt-auto">
+<div class="max-w-[1200px] mx-auto px-8 py-xl">
+<div class="grid md:grid-cols-4 gap-xl mb-lg">
+<div class="col-span-2">
+<div class="flex items-center gap-2 mb-md">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="shield">shield</span>
+<span class="font-h3 text-primary">WhistleTrack Nigeria</span>
+</div>
+<div class="bg-surface-container p-md rounded-lg border-l-4 border-tertiary">
+<p class="font-body-md text-on-tertiary-container italic mb-1">"We don't track you. Your voice is protected."</p>
+<p class="font-caption text-on-surface-variant font-bold uppercase">— Whistleblower Pledge</p>
+</div>
+</div>
+<div>
+<h5 class="font-button text-primary mb-md">Resources</h5>
+<ul class="flex flex-col gap-sm">
+<li><a class="font-body-sm text-slate-500 hover:text-blue-600 transition-all hover:underline decoration-blue-500/30 underline-offset-4" href="#">Privacy Policy</a></li>
+<li><a class="font-body-sm text-slate-500 hover:text-blue-600 transition-all hover:underline decoration-blue-500/30 underline-offset-4" href="#">Security Commitment</a></li>
+<li><a class="font-body-sm text-slate-500 hover:text-blue-600 transition-all hover:underline decoration-blue-500/30 underline-offset-4" href="#">Whistleblower Pledge</a></li>
+<li><a class="font-body-sm text-slate-500 hover:text-blue-600 transition-all hover:underline decoration-blue-500/30 underline-offset-4" href="#">Contact Support</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-button text-primary mb-md">Contact</h5>
+<p class="font-body-sm text-slate-500">Abuja Headquarters<br/>Federal Capital Territory<br/>Nigeria</p>
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-slate-200 dark:border-slate-800 gap-4">
+<p class="font-sans text-xs text-slate-500">© 2024 WhistleTrack Nigeria. Securing the future through transparency.</p>
+<div class="flex gap-md">
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-primary transition-colors" data-icon="facebook">social_leaderboard</span>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-primary transition-colors" data-icon="share">share</span>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-primary transition-colors" data-icon="mail">mail</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
