@@ -195,10 +195,6 @@ Add these entries:
 
 Visit: `https://yourdomain.com/`
 
-**Default Admin Login:**
-- URL: `https://yourdomain.com/admin/login.php`
-- Username: `admin`
-- Password: `Admin@2025`
 
 **CHANGE IMMEDIATELY AFTER FIRST LOGIN!**
 
